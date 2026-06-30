@@ -63,10 +63,7 @@ Project ini akan terus dikembangkan, dengan rencana:
 
 ## 📬 Kontak
 
-* Email: *(isi email kamu)*
-* GitHub: *(opsional)*
-* LinkedIn: *(opsional tapi disarankan)*
-
+* Email: *tegarsatria1975@gmail.com*
 ---
 
 Terima kasih sudah berkunjung 🙌
